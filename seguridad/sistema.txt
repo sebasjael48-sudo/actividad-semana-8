@@ -1,0 +1,8 @@
+Comando uname -a:
+Muestra información detallada del sistema operativo Linux, incluyendo la versión del kernel, arquitectura y nombre del equipo.
+
+Comando whoami:
+Muestra el nombre del usuario que actualmente está utilizando el sistema.
+
+Importancia:
+Conocer la información del sistema ayuda a administrar correctamente un servidor, identificar versiones instaladas, verificar usuarios activos y facilitar tareas de mantenimiento, configuración y seguridad.
